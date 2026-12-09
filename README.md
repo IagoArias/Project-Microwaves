@@ -4,7 +4,7 @@ Machine learning pipeline for retrieving vertical atmospheric temperature profil
 
 ## Overview
 
-Passive microwave sounders measure thermal radiation emitted by atmospheric constituents—primarily oxygen ($\text{O}_2$, 50–70 GHz) for temperature profiling and water vapor ($\text{H}_2\text{O}$) for humidity profiling. Because $\text{O}_2$ is well-mixed in the atmosphere, brightness temperatures at different frequencies correspond to emissions from distinct altitude (pressure) levels.
+Passive microwave sounders measure thermal radiation emitted by $\text{O}_2$ for temperature profiling and water vapor $\text{H}_2\text{O}$ for humidity profiling. Because $\text{O}_2$ is well-mixed in the atmosphere, brightness temperatures at different frequencies correspond to emissions from distinct altitude (pressure) levels.
 
 This repository evaluates dimensionality reduction techniques and regression models for mapping multi-channel brightness temperatures to vertical atmospheric temperature profiles, alongside altitude-dependent error visualization.
 
